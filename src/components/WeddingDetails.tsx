@@ -109,11 +109,8 @@ export default function WeddingDetails() {
                 </div>
               </div>
 
-              {/* Peacock feather decoration */}
-              <div className="mt-12 flex justify-center gap-8">
-                <div className="w-16 h-24 bg-gradient-to-b from-emerald-500 to-blue-600 rounded-full opacity-60 animate-sway" />
-                <div className="w-16 h-24 bg-gradient-to-b from-emerald-500 to-blue-600 rounded-full opacity-60 animate-sway" style={{ animationDelay: '0.5s' }} />
-              </div>
+             
+             
             </div>
           </div>
         </div>
